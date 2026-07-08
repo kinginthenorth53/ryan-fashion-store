@@ -1,0 +1,1121 @@
+﻿/* ==========================================================================
+   1. PREMIUM THREE-FONT SYSTEM TOKENS & SYSTEM VARIABLES
+   ========================================================================== */
+:root {
+    --purple: #6C4CF1; /* Your requested premium vibrant primary */
+    --purple-dark: #5E2FE0;
+    --purple-light: #EFE9FF;
+    --purple-secondary: #8A6CFB; /* Your requested structural secondary accent */
+    --accent-coral: #FF6B81; /* Your requested vibrant pink highlight tag */
+    --text: #222222; /* Your requested deep body text gray color */
+    --text-soft: #6B7280;
+    --bg: #F6F7FB; /* Your requested modern background slate canvas */
+    --card: #FFFFFF;
+    --border: #ECEAF3;
+    --danger: #F0396B;
+    --radius: 20px; /* Smoother corporate micro-border clipping curvatures */
+    /* Dedicated premium dynamic e-commerce typographic stack configurations */
+    --font-heading: 'Poppins', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-price: 'Montserrat', system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    background-color: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+    transition: background 0.25s ease;
+}
+
+/* 2. SUBTLE BACKDROP AMBIENT BLOB PATTERN OVERLAYS (Opacity 6%) */
+.bg-overlay-shapes {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+    background-image: radial-gradient(circle at 15% 20%, rgba(108, 76, 241, 0.06) 0%, transparent 40%), radial-gradient(circle at 85% 75%, rgba(255, 107, 129, 0.05) 0%, transparent 45%);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Master application layout framework */
+.app {
+    display: grid;
+    grid-template-columns: 270px 1fr; /* Expanded viewport space allocation for complex sidebar layouts */
+    min-height: 100vh;
+    transition: grid-template-columns 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+    .app.sidebar-hidden {
+        grid-template-columns: 0px 1fr;
+    }
+
+/* ==========================================================================
+   3. IPHONE GRADE HIGH-END GLASSMORPHIC SIDEBAR ENGINE
+   ========================================================================== */
+.sidebar {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(25px) saturate(190%);
+    -webkit-backdrop-filter: blur(25px) saturate(190%);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    white-space: nowrap;
+    height: calc(100vh - 32px);
+    margin: 16px 0 16px 16px;
+    border-radius: var(--radius);
+    box-shadow: 0 10px 30px rgba(108, 76, 241, 0.03);
+    z-index: 100;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), margin-left 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: sidebarSlideIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes sidebarSlideIn {
+    0% {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.sidebar.hidden {
+    margin-left: -270px;
+    transform: translateX(-270px);
+}
+
+/* Premium Brand Square Emblem Alignment Block */
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px;
+}
+
+.logo-emblem {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, var(--purple) 0%, var(--purple-secondary) 100%);
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(108, 76, 241, 0.25);
+}
+
+.logo-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.2;
+}
+
+.brand-sub {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--text-soft);
+    letter-spacing: 0.5px;
+}
+
+.nav-divider {
+    border: none;
+    border-top: 1px solid rgba(108, 76, 241, 0.08);
+    width: 100%;
+    margin: 14px 0;
+}
+
+/* User Identity Profile Block */
+.user-profile-badge {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 4px;
+}
+
+.profile-avatar {
+    width: 38px;
+    height: 38px;
+    background: var(--purple-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    border: 1px solid rgba(108, 76, 241, 0.15);
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-welcome {
+    font-size: 10px;
+    color: var(--text-soft);
+}
+
+.profile-username {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.1;
+    margin-bottom: 2px;
+}
+
+.profile-tier {
+    font-size: 9.5px;
+    font-weight: 700;
+    color: var(--purple);
+}
+
+/* Embedded Scrolling Wrapper Container for content overflow support */
+.sidebar-scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 2px;
+}
+
+    .sidebar-scroll-area::-webkit-scrollbar {
+        width: 4px;
+    }
+
+    .sidebar-scroll-area::-webkit-scrollbar-thumb {
+        background: rgba(108, 76, 241, 0.1);
+        border-radius: 10px;
+    }
+
+.menu-header-tag {
+    display: block;
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--text-soft);
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    margin: 16px 4px 6px;
+}
+
+/* 4. SPRING LOADED HOVER ANIMATIONS FOR NAV CONTENT LINKS */
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+    .nav a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        color: var(--text-soft);
+        font-size: 13.5px;
+        font-weight: 500;
+        transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+        .nav a .icon {
+            transition: transform 0.25s ease;
+        }
+
+        .nav a:hover {
+            background: var(--purple-light);
+            color: var(--purple);
+            transform: translateX(5px); /* Smooth movement right */
+            box-shadow: -4px 0 0 var(--purple); /* Micro purple line accent indicator */
+        }
+
+            .nav a:hover .icon {
+                transform: rotate(12deg) scale(1.1); /* Micro icon dynamic rotation feedback */
+            }
+
+        .nav a.active {
+            background: var(--purple);
+            color: #FFFFFF;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(108, 76, 241, 0.18);
+        }
+
+/* Sidebar Analytics Platform Data Widgets */
+.sidebar-stats {
+    background: rgba(108, 76, 241, 0.03);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--text-soft);
+}
+
+.stat-val {
+    font-weight: 700;
+    color: var(--text);
+}
+
+/* Sidebar Integrated Action Cutout Promos */
+.sidebar-promo-card {
+    background: linear-gradient(135deg, rgba(138, 108, 251, 0.08) 0%, rgba(255, 107, 129, 0.05) 100%);
+    border: 1px solid rgba(138, 108, 251, 0.15);
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 18px;
+    text-align: center;
+    white-space: normal;
+}
+
+.promo-badge {
+    background: var(--accent-coral);
+    color: #FFFFFF;
+    font-size: 8.5px;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+}
+
+.sidebar-promo-card h4 {
+    margin: 6px 0 2px 0;
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.sidebar-promo-card p {
+    margin: 0 0 10px 0;
+    font-size: 11px;
+    color: var(--text-soft);
+}
+
+.promo-btn {
+    display: block;
+    background: var(--purple);
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(108, 76, 241, 0.2);
+    transition: transform 0.2s;
+}
+
+    .promo-btn:hover {
+        transform: scale(1.03);
+    }
+
+.quick-help-box {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 2px;
+}
+
+.help-link {
+    font-size: 11.5px;
+    color: var(--text-soft);
+    padding: 4px;
+}
+
+    .help-link:hover {
+        color: var(--purple);
+    }
+
+.theme-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 12px;
+    font-size: 12px;
+    color: var(--text-soft);
+    font-weight: 600;
+    border-top: 1px solid rgba(108, 76, 241, 0.08);
+}
+
+    .theme-section button {
+        background: var(--card);
+        border: 1px solid var(--border);
+        color: var(--text);
+        padding: 6px 12px;
+        border-radius: 8px;
+        font-size: 11px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.2s;
+    }
+
+        .theme-section button:hover {
+            background: var(--purple-light);
+            border-color: var(--purple);
+        }
+
+/* Main Workspace Framework Area Layout */
+.main {
+    padding: 24px;
+    overflow-x: hidden;
+}
+
+/* Extended Head Actions Topbar */
+.topbar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 12px 18px;
+    border-radius: 14px;
+    gap: 10px;
+    color: var(--text-soft);
+    font-size: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.01);
+}
+
+    .search input {
+        border: none;
+        outline: none;
+        background: transparent;
+        color: var(--text);
+        width: 100%;
+        font-family: var(--font-body);
+    }
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-trigger-btn {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-soft);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+}
+
+    .action-trigger-btn:hover {
+        border-color: var(--purple);
+        color: var(--purple);
+        background: var(--purple-light);
+    }
+
+.iconbtn {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+/* Circular Category Selection Cards Track */
+.visual-categories-section {
+    margin-bottom: 24px;
+}
+
+.row-section-title {
+    font-family: var(--font-heading);
+    margin: 0 0 14px 0;
+    font-size: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text);
+}
+
+.categories-circle-flex {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    padding: 4px 2px;
+}
+
+.cat-circle-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.circle-avatar {
+    width: 64px;
+    height: 64px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+    transition: all 0.25s ease;
+}
+
+.cat-circle-card span {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-soft);
+}
+
+.cat-circle-card:hover .circle-avatar {
+    transform: translateY(-4px) scale(1.05);
+    border-color: var(--purple);
+    box-shadow: 0 10px 20px rgba(108, 76, 241, 0.08);
+}
+
+.cat-circle-card:hover span {
+    color: var(--purple);
+}
+
+.categories-bar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    overflow-x: auto;
+    padding: 2px 0;
+}
+
+.cat-pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-soft);
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+    .cat-pill:hover, .cat-pill.active {
+        background: var(--purple);
+        border-color: var(--purple);
+        color: #FFFFFF;
+    }
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    margin-bottom: 14px;
+}
+
+    .section-head h3 {
+        font-family: var(--font-heading);
+        margin: 0;
+        font-size: 19px;
+        font-weight: 800;
+    }
+
+.section-subtitle-link {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--purple);
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   5. PREMIUM PRODUCT CARD HOVER ZOOM & TRANSLATIONS GRID
+   ========================================================================== */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 22px;
+    margin-bottom: 32px;
+}
+
+.product {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Contains sliding action buttons securely */
+    box-shadow: 0 4px 14px rgba(0,0,0,0.01);
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+    /* Hover Zoom & Dynamic Luxury shadow transitions */
+    .product:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 30px rgba(108, 76, 241, 0.08);
+    }
+
+    .product .thumb {
+        height: 180px;
+        width: 100%;
+        border-radius: 14px;
+        margin-bottom: 12px;
+        overflow: hidden;
+        background: var(--bg);
+    }
+
+        .product .thumb img {
+            transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+    /* Thumbnail inner structural zoom tracking trigger */
+    .product:hover .thumb img {
+        transform: scale(1.08);
+    }
+
+    .product h5 {
+        font-family: var(--font-heading);
+        margin: 4px 0 2px;
+        font-size: 14.5px;
+        font-weight: 700;
+        color: var(--text);
+    }
+
+    .product .cat-label {
+        font-size: 12px;
+        color: var(--text-soft);
+        margin-bottom: 10px;
+    }
+
+    .product .price {
+        font-family: var(--font-price);
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--text);
+        margin-top: auto;
+    }
+
+    /* Modern Sliding Trigger Cart Add Button Configuration */
+    .product .cart-add {
+        position: absolute;
+        bottom: -50px; /* Securely tucked beneath card limits initially */
+        left: 14px;
+        right: 14px;
+        height: 38px;
+        border-radius: 30px;
+        background: var(--purple);
+        color: #FFFFFF;
+        border: none;
+        font-family: var(--font-body);
+        font-size: 12.5px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        cursor: pointer;
+        box-shadow: 0 8px 16px rgba(108, 76, 241, 0.2);
+        transition: bottom 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.2s;
+    }
+
+    /* Slide item upward into view space frames upon element focus triggers */
+    .product:hover .cart-add {
+        bottom: 12px;
+    }
+
+    .product .cart-add:hover {
+        background: var(--purple-dark);
+    }
+
+/* Dynamic Product Sale Badges Formatting context overlay lines */
+.product-badge-overlay {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    background: var(--text);
+    color: #FFFFFF;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    z-index: 2;
+    letter-spacing: 0.5px;
+}
+
+    .product-badge-overlay.hot {
+        background: var(--accent-coral);
+    }
+
+/* Secondary Graphic Content fallbacks helper row elements */
+.sale-row-banner-fallback {
+    background: linear-gradient(135deg, var(--purple-dark) 0%, var(--purple) 100%);
+    border-radius: var(--radius);
+    padding: 40px;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.fallback-promo-content h3 {
+    font-family: var(--font-heading);
+    margin: 0 0 6px 0;
+    font-size: 22px;
+}
+
+.fallback-promo-content p {
+    margin: 0;
+    opacity: 0.85;
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   6. SEAMLESS DEEP HERO LAYOUT WIREFRAMES
+   ========================================================================== */
+.hero-banner {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin-bottom: 28px;
+    min-height: 540px;
+}
+
+.hero-text-container {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    background: rgba(108, 76, 241, 0.02);
+}
+
+.hero-glass-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(25px) saturate(210%);
+    -webkit-backdrop-filter: blur(25px) saturate(210%);
+    border-top: 1px solid rgba(255, 255, 255, 0.45);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+    padding: 24px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    z-index: 2;
+}
+
+.hero-brand-title {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--purple);
+    text-transform: uppercase;
+}
+
+.hero-tag {
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--text-soft);
+    letter-spacing: 1px;
+}
+
+.hero-text-container h1 {
+    font-family: var(--font-heading);
+    margin: 0;
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--text);
+}
+
+.hero-text-container p {
+    margin: 0 auto;
+    font-size: 12.5px;
+    color: var(--text-soft);
+    max-width: 300px;
+    line-height: 1.45;
+}
+
+/* Rounded Modern Luxury Action Buttons Shadow Configurations */
+.hero-btn {
+    background: var(--purple);
+    color: #FFFFFF;
+    padding: 12px 32px;
+    border-radius: 50px; /* Circular modern boundary profile requested */
+    font-weight: 600;
+    font-size: 12px;
+    box-shadow: 0 12px 24px rgba(108, 76, 241, 0.25); /* Bold elevated projection shadow */
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    margin-top: 4px;
+}
+
+    .hero-btn:hover {
+        transform: translateY(-4px); /* Vertical elevation float response */
+        box-shadow: 0 16px 32px rgba(108, 76, 241, 0.35);
+    }
+
+.hero-sub-photo {
+    width: 100%;
+    overflow: hidden;
+    flex: 1;
+}
+
+    .hero-sub-photo.top-slot {
+        border-radius: 0;
+    }
+
+    .hero-sub-photo.bottom-slot {
+        border-radius: 0;
+    }
+
+.hero-image-slot {
+    background: var(--purple-light);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-left: 1px solid var(--border);
+    position: relative;
+}
+
+.feature-badges {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.badge-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* ==========================================================================
+   7. FLOATING DYNAMIC HUD CART BUBBLE SYSTEM
+   ========================================================================== */
+.floating-cart-hud-bubble {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 0 18px;
+    height: 58px;
+    border-radius: 40px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 999;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+    .floating-cart-hud-bubble:hover {
+        transform: scale(1.06) translateY(-2px);
+        border-color: var(--purple);
+        box-shadow: 0 16px 40px rgba(108, 76, 241, 0.15);
+    }
+
+.hud-item-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-soft);
+}
+
+.cart-badge {
+    background: var(--accent-coral);
+    color: white;
+    font-family: var(--font-price);
+    font-size: 11px;
+    font-weight: 700;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 4px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Glass Frosted Drawer Panels */
+.cartpanel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 350px;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-left: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.03);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateX(100%);
+    z-index: 1000;
+}
+
+    .cartpanel.show {
+        transform: translateX(0);
+    }
+
+.cart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    .cart-head h3 {
+        font-family: var(--font-heading);
+        margin: 0;
+        font-size: 16px;
+    }
+
+    .cart-head .close {
+        font-size: 16px;
+        cursor: pointer;
+        color: var(--text-soft);
+    }
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.totals {
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    font-size: 14px;
+}
+
+    .totals .row {
+        display: flex;
+        justify-content: space-between;
+        color: var(--text-soft);
+    }
+
+.checkout-btn {
+    background: var(--purple);
+    color: #FFFFFF;
+    border: none;
+    padding: 14px;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(108, 76, 241, 0.2);
+}
+
+/* ==========================================================================
+   8. CORPORATE EXTENDED APP LUXURY FOOTER LAYOUT
+   ========================================================================== */
+.app-luxury-footer {
+    background: #111116;
+    color: #9499a6;
+    padding: 50px 40px 24px 40px;
+    font-family: var(--font-body);
+    margin-top: 40px;
+    border-top: 1px solid #1c1d24;
+}
+
+.footer-grid-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+    .footer-column h4 {
+        color: #FFFFFF;
+        font-family: var(--font-heading);
+        font-size: 20px;
+        margin: 0 0 4px 0;
+    }
+
+    .footer-column h5 {
+        color: #FFFFFF;
+        font-family: var(--font-heading);
+        font-size: 14px;
+        margin: 0 0 4px 0;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .footer-column p {
+        font-size: 13px;
+        line-height: 1.5;
+        margin: 0;
+    }
+
+    .footer-column a {
+        font-size: 13px;
+        transition: color 0.2s;
+    }
+
+        .footer-column a:hover {
+            color: #FFFFFF;
+        }
+
+.footer-input-row {
+    display: flex;
+    background: #1c1d24;
+    border: 1px solid #2b2d38;
+    border-radius: 30px;
+    padding: 4px;
+    overflow: hidden;
+}
+
+    .footer-input-row input {
+        background: transparent;
+        border: none;
+        outline: none;
+        padding: 8px 14px;
+        color: #FFFFFF;
+        font-size: 12.5px;
+        flex: 1;
+    }
+
+.footer-subscribe-btn {
+    background: #FFFFFF;
+    color: #111116;
+    border: none;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 0 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.footer-bottom-bar {
+    max-width: 1200px;
+    margin: 0 auto;
+    border-top: 1px solid #1c1d24;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.footer-social-row a {
+    margin-left: 10px;
+}
+
+    .footer-social-row a:hover {
+        color: #FFFFFF;
+    }
+
+/* DARK MODE CORE INTERFACE CONTROL STATES */
+body.dark-mode {
+    --bg: #0C0D14;
+    --card: #131520;
+    --text: #FFFFFF;
+    --text-soft: #8E94A6;
+    --border: #1E202E;
+}
+
+    body.dark-mode .sidebar {
+        background: rgba(19, 21, 32, 0.8);
+        border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    body.dark-mode .hero-glass-card {
+        background: rgba(19, 21, 32, 0.7);
+        border-top: 1px solid rgba(255,255,255,0.06);
+        border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    body.dark-mode .cartpanel {
+        background: rgba(19, 21, 32, 0.85);
+        border-left-color: rgba(255,255,255,0.05);
+    }
+
+    body.dark-mode .circle-avatar {
+        background: #1A1D2C;
+    }
+
+/* Micro load utility keyframe triggers */
+.animate-fade-in {
+    animation: contentFadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes contentFadeUp {
+    0% {
+        transform: translateY(15px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

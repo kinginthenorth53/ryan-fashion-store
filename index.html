@@ -1,0 +1,240 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryan Fashion Store — Elite Luxury Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fashion store css.css">
+</head>
+<body>
+
+    <div class="bg-overlay-shapes"></div>
+
+    <div class="app" id="appLayout">
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="logo-box">
+                <div class="logo-emblem">RF</div>
+                <div class="logo-meta">
+                    <span class="brand-name">Ryan Fashion</span>
+                    <span class="brand-sub">Premium Store</span>
+                </div>
+            </div>
+
+            <hr class="nav-divider">
+
+            <div class="user-profile-badge">
+                <div class="profile-avatar">👤</div>
+                <div class="profile-info">
+                    <span class="profile-welcome">Welcome back,</span>
+                    <span class="profile-username">Ryan</span>
+                    <span class="profile-tier">👑 Premium Member</span>
+                </div>
+            </div>
+
+            <hr class="nav-divider">
+
+            <div class="sidebar-scroll-area">
+                <nav class="nav">
+                    <span class="menu-header-tag">Explore Store</span>
+                    <a href="#" class="active"><span class="icon">🏠</span><span class="label">Home</span></a>
+                    <a href="#"><span class="icon">👗</span><span class="label">Women</span></a>
+                    <a href="#"><span class="icon">👔</span><span class="label">Men</span></a>
+                    <a href="#"><span class="icon">👟</span><span class="label">Shoes</span></a>
+                    <a href="#"><span class="icon">👜</span><span class="label">Accessories</span></a>
+                    <a href="#"><span class="icon">🔥</span><span class="label">New Arrivals</span></a>
+                    <a href="#"><span class="icon">⭐</span><span class="label">Best Sellers</span></a>
+                    <a href="#"><span class="icon">💰</span><span class="label">Sale</span></a>
+
+                    <span class="menu-header-tag">Personal Hub</span>
+                    <a href="#"><span class="icon">❤</span><span class="label">Wishlist</span></a>
+                    <a href="#"><span class="icon">📦</span><span class="label">My Orders</span></a>
+                    <a href="#"><span class="icon">⚙</span><span class="label">Settings</span></a>
+
+                    <span class="menu-header-tag">Live Operations Metrics</span>
+                    <div class="sidebar-stats">
+                        <div class="stat-row"><span>🔥 Today's Deals:</span><span class="stat-val">8 Flash Sales</span></div>
+                        <div class="stat-row"><span>📦 New In Store:</span><span class="stat-val">12 Products</span></div>
+                        <div class="stat-row"><span>✨ Total Items:</span><span class="stat-val">450+ Styles</span></div>
+                        <div class="stat-row"><span>⭐ Platform Rating:</span><span class="stat-val">4.9 / 5.0</span></div>
+                    </div>
+                </nav>
+
+                <div class="sidebar-promo-card">
+                    <span class="promo-badge">SUMMER SALE</span>
+                    <h4>Up to 50% OFF</h4>
+                    <p>On selected luxury items</p>
+                    <a href="#storeGridTitle" class="promo-btn">Shop Now</a>
+                </div>
+
+                <span class="menu-header-tag">Customer Support</span>
+                <div class="quick-help-box">
+                    <a href="#" class="help-link">💬 Live Chat Support</a>
+                    <a href="#" class="help-link">📞 Contact Us</a>
+                    <a href="#" class="help-link">❓ Help & FAQs</a>
+                </div>
+            </div>
+
+            <hr class="nav-divider">
+
+            <div class="theme-section">
+                <span>Interface Theme</span>
+                <button id="themeToggle">🌙 Dark Mode</button>
+            </div>
+        </aside>
+
+        <main class="main">
+
+            <div class="topbar">
+                <button class="iconbtn" id="menuToggle">☰</button>
+                <div class="search">
+                    🔍 <input id="searchInput" placeholder="Search clothes, shoes, lifestyle brands...">
+                </div>
+                <div class="topbar-actions">
+                    <button class="action-trigger-btn">❤️ <span class="action-label">Wishlist</span></button>
+                    <button class="action-trigger-btn">🔔 <span class="action-label">Notifications</span></button>
+                </div>
+            </div>
+
+            <div id="homeView">
+
+                <section class="hero-banner animate-fade-in">
+                    <div class="hero-text-container">
+                        <div class="hero-sub-photo top-slot">
+                            <img src="download (20).jpeg" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="hero-glass-card">
+                            <div class="hero-brand-title">✨ Ryan Fashion Store</div>
+                            <span class="hero-tag">NEW COLLECTION 2026</span>
+                            <h1>Luxury Fashion</h1>
+                            <p>Discover outfits meticulously made for every milestone occasion.</p>
+                            <a href="#storeGridTitle" class="hero-btn">Shop Now</a>
+                        </div>
+
+                        <div class="hero-sub-photo bottom-slot">
+                            <img src="download (21).jpeg" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                    </div>
+                    <div class="hero-image-slot" style="padding: 0;">
+                        <img src="download (16).jpeg" alt="Fashion Luxury Banner" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </section>
+
+                <section class="visual-categories-section">
+                    <h4 class="row-section-title">Shop by Department</h4>
+                    <div class="categories-circle-flex">
+                        <div class="cat-circle-card"><div class="circle-avatar">👗</div><span>Women</span></div>
+                        <div class="cat-circle-card"><div class="circle-avatar">👔</div><span>Men</span></div>
+                        <div class="cat-circle-card"><div class="circle-avatar">👟</div><span>Shoes</span></div>
+                        <div class="cat-circle-card"><div class="circle-avatar">⌚</div><span>Watches</span></div>
+                        <div class="cat-circle-card"><div class="circle-avatar">👜</div><span>Bags</span></div>
+                        <div class="cat-circle-card"><div class="circle-avatar">💍</div><span>Jewelry</span></div>
+                    </div>
+                </section>
+
+                <section class="feature-badges">
+                    <div class="badge-item"><span>⚡</span> Premium Quality Certified</div>
+                    <div class="badge-item"><span>📦</span> Nationwide Secure Shipping</div>
+                    <div class="badge-item"><span>🔒</span> M-Pesa / Card Secured</div>
+                </section>
+
+                <section class="categories-bar">
+                    <button class="cat-pill active">All Products</button>
+                    <button class="cat-pill">Makeup</button>
+                    <button class="cat-pill">Watches</button>
+                    <button class="cat-pill">Mens Clothing</button>
+                    <button class="cat-pill">Womens Clothing</button>
+                    <button class="cat-pill">Perfume</button>
+                    <button class="cat-pill">Electronics</button>
+                    <button class="cat-pill">Shoes</button>
+                    <button class="cat-pill">Skincare</button>
+                </section>
+
+                <div class="section-head">
+                    <h3 id="storeGridTitle">🔥 Trending Products</h3>
+                    <span class="section-subtitle-link">View All Items →</span>
+                </div>
+                <section class="product-grid" id="mainStoreGrid"></section>
+
+                <div class="section-head">
+                    <h3>⚡ Flash Sale Discoveries</h3>
+                </div>
+                <div class="sale-row-banner-fallback">
+                    <div class="fallback-promo-content">
+                        <h3>Mid-Year Premium Flash Sale</h3>
+                        <p>Prices cut live up to 30% off. Ends tonight.</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <aside class="cartpanel" id="cartPanel">
+            <div class="cart-head">
+                <h3>My Cart (<span id="cartCount">0</span>)</h3>
+                <span class="close" id="closeCart">✕</span>
+            </div>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="totals">
+                <div class="row">
+                    <span>Total</span>
+                    <span id="total">Ksh 0</span>
+                </div>
+            </div>
+            <button class="checkout-btn">🔒 Secure Checkout</button>
+        </aside>
+
+        <button id="cartToggle" class="floating-cart-hud-bubble">
+            🛒
+            <span id="cartBadge" class="cart-badge">0</span>
+            <span class="hud-item-label">Items</span>
+        </button>
+
+    </div>
+
+    <footer class="app-luxury-footer">
+        <div class="footer-grid-container">
+            <div class="footer-column brand-info">
+                <h4>Ryan Fashion</h4>
+                <p>Curating exceptional premium quality apparel and premium essentials for modern milestones since 2026.</p>
+            </div>
+            <div class="footer-column">
+                <h5>Discover</h5>
+                <a href="#">About Us</a>
+                <a href="#">New Collection</a>
+                <a href="#">Featured Brands</a>
+                <a href="#">Store Locations</a>
+            </div>
+            <div class="footer-column">
+                <h5>Assistance</h5>
+                <a href="#">Privacy & Legal</a>
+                <a href="#">Returns & Exchanges</a>
+                <a href="#">Shipping Profiles</a>
+                <a href="#">Contact Desk</a>
+            </div>
+            <div class="footer-column newsletter-col">
+                <h5>Stay Updated</h5>
+                <p>Join our priority subscriber circular registry for private release tracking notifications.</p>
+                <div class="footer-input-row">
+                    <input type="email" placeholder="Enter your email...">
+                    <button class="footer-subscribe-btn">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <span>© 2026 Ryan Fashion Store. All Rights Secured.</span>
+            <div class="footer-social-row">
+                <a href="#">Instagram</a> · <a href="#">Facebook</a> · <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="fashion store.js"></script>
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+</body>
+</html>
